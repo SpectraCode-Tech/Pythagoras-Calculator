@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pythagoras' Site</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <form>
+    <h1>PYTHAGORAS' THEOREM</h1>
+    <p>Fill in the triangle's values according to the sides</p>
+    <label for="HYP">HYP:</label>
+    <input type="number"  id="HYP"><br>
+    <label for="ADJ">ADJ:</label>
+    <input type="number" id="ADJ"><br>
+    <label for="OPP">OPP: </label>
+    <input type="number"  id="OPP"><br>
+    <button type="button" id="Solve" onclick= "pyth()">Solve</button>
+    <p id="answer"></p>
+  </form>
+  <script src="index.js"></script>
+</body>
+</html>
